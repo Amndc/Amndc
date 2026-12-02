@@ -24,8 +24,6 @@ I enjoy learning how things work under the hood, building projects from scratch 
 🧩 Software Architecture
 ⚙️ C# and C++ for more complex applications
 ```
-## 📌 Featured Projects
 
-A collection of projects I'm building while learning, experimenting and occasionally breaking things.
 
 ![Snake animation](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)
